@@ -1,0 +1,10 @@
+*.class
+*.jar
+*.war
+.DS_Store
+document.txt
+Document.txt
+.idea/
+*.iml
+out/
+bin/
