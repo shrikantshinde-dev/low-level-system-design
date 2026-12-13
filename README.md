@@ -1,11 +1,33 @@
 # Low Level System Design
 
-Learning notes and code for low-level system design (LLD).
+Structured notes and runnable examples for **low-level system design (LLD)** interviews and practice.
 
-## Topics
+## Repository layout
 
-| Folder | Topic |
+| Path | Description |
 | --- | --- |
-| [`solid-properties/`](solid-properties/) | SOLID principles with a Document Editor example |
+| [`solid-properties/`](solid-properties/) | SOLID principles with a Document Editor (Java) |
 
-Start with [`solid-properties/README.md`](solid-properties/README.md).
+## Quick start
+
+```bash
+cd solid-properties
+javac Main.java && java Main
+```
+
+Console output is printed and written to `document.txt` in that folder.
+
+## Topics covered
+
+- Object-oriented design
+- SOLID principles (S, O, L, I, D)
+- Separation of concerns (model vs persistence vs editor)
+- Extensibility without modifying core classes
+
+## Author
+
+**Shrikant Shinde** — [GitHub](https://github.com/shrikantshinde-dev)
+
+## License
+
+MIT — see [LICENSE](LICENSE).
